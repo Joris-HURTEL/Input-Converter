@@ -70,6 +70,21 @@ plan, la souris et le clavier fonctionnent normalement.
 
 Pour vérifier la manette : `Windows + R`, `joy.cpl`, puis *Propriétés* de la manette.
 
+## Mises à jour
+
+Au démarrage, l'application regarde si une nouvelle version est publiée ici. Si c'est le cas, un
+bandeau vert apparaît en haut de la fenêtre. Depuis la v1.1.0, cliquez sur **Mettre à jour et
+redémarrer** : l'application télécharge la nouvelle version, vérifie qu'elle est intacte, remplace
+le fichier au même endroit et redémarre. La version précédente est gardée en une seule copie de
+secours dans `%APPDATA%\InputConverter\update`. Le menu **Options** permet de couper cette
+recherche au démarrage, ou de la lancer à la main avec **Vérifier maintenant**.
+Avec la v1.0.0, téléchargez la nouvelle version ci-dessus, quittez l'application et remplacez
+l'ancien fichier par le nouveau.
+Vos réglages sont conservés.
+
+Double-cliquer à nouveau sur `Input-Converter.exe` alors que l'application est ouverte ramène
+simplement sa fenêtre au premier plan.
+
 ## Vos réglages
 
 Les réglages sont enregistrés dans `%APPDATA%\InputConverter\config.toml`, les profils dans
